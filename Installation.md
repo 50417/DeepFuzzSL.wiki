@@ -1,7 +1,7 @@
-Installation
-
+# Development Platforms
 DeepFuzzer is tested on Ubuntu 18.04 and CentOS 7. The project can be built on Windows as well after adaptation of this script to compile protocol buffer files. The project can be built on TACC. Make sure to include <PATH_TO_libcudnn> in LD_LIBRARY_PATH
 
+# Running DeepFuzzer
 $ export LD_LIBRARY_PATH=<PATH_TO_libcudnn>:$LD_LIBRARY_PATH
 
 First, create virtual environment using Anaconda so that the installation doesnot conflict with system wide installs.
